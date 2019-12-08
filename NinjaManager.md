@@ -29,10 +29,14 @@ Actions:
 * Web - Farm Web
 * Wood - Farm Wood
 * IronS- Farm Iron Snow Country
-* 
-* 
-* 
-* 
+* Dark_chakra_eel - Farm Dark Chakra Eel
+* Granite - Farm Granite
+* Serpent_scale - Farm Serpent Scale
+* Serpent_soul - Farm Serpent Soul 
+* Lava - Farm Lava
+* Quicklime - Farm Quicklime
+* Uchiha_crest - Farm Uchiha crest - easy path
+* Cursed_feather - Farm Cursed feather
 
 ***
 
@@ -50,6 +54,8 @@ Actions:
 ***
 
 * Demonic_flute - Farms demonic flute LW
+* Firestorm_staff - Farms Firestorm staff LW
+* Occult_grimoire - Farms Occult grimoire LW
 
 ***
 
